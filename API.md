@@ -1,10 +1,9 @@
 Request for Lot Data Returns:
 ```
 {
-    "lastUpdated": string, // timestamp when database was refreshed
-    "lots": [
-        {
-            "name": string,
+    "lastUpdated": string,
+    "lots": {
+        "name": { //key is name of lot
             "location": string,
             "capacity": int,
             "percentFull": double, // interval [0,1]
@@ -20,6 +19,6 @@ Request for Lot Data Returns:
                 "percent": double // interval [0,1]
             }
         }
-    ]
+    }
 }
 ```
