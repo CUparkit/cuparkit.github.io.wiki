@@ -1,7 +1,7 @@
-Returns:
+Request for Lot Data Returns:
 ```
 {
-    "lastUpdated": string,
+    "lastUpdated": string, // timestamp when database was refreshed
     "lots": [
         {
             "name": string,
