@@ -3,7 +3,7 @@ Request for Lot Data Returns:
 {
     "lastUpdated": string,
     "lots": {
-        "name": { //key is name of lot
+        "name": { // key is name of lot
             "location": string,
             "capacity": int,
             "percentFull": double, // interval [0,1]
